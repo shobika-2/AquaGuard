@@ -70,6 +70,7 @@ Hardware prototype and source code available. Further documentation is in progre
 The following image shows our AquaGuard hardware prototype.
 
 ![AquaGuard Hardware Setup]
+https://github.com/shobika-2/AquaGuard/blob/main/image.png?raw=true
 
 ## Project Demonstration Video
 
